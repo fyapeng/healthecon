@@ -1,12 +1,12 @@
 # healthecon
 
-[访问健康经济学研究观察](https://healthecon.fyapeng.com/) · [前端数据说明](docs/reading-data.md) · [前端设计委托](docs/gemini-design-brief.md)
+[访问健康经济学研究观察](https://healthecon.sencium.org/) · [前端数据说明](docs/reading-data.md) · [前端设计委托](docs/gemini-design-brief.md)
 
 中文公共文献站。收录健康经济学研究，展示五大经济学期刊的年度变化和 NBER 工作论文。读者可以从图表进入对应论文，按年、期刊、主题、研究地点筛选，阅读中英文题名和摘要，通过 DOI 核对论文。
 
 ## 当前快照
 
-目录自 2003 年起按月更新。五大刊栏目默认展示已编入卷期的研究论文，另设提前在线论文、讲座与评论的入口。NBER 按工作论文首次发布年记录。[当前收录篇数、摘要覆盖与统计口径](https://healthecon.fyapeng.com/#about)随网站同步更新。
+目录自 2003 年起按月更新。五大刊栏目默认展示已编入卷期的研究论文，另设提前在线论文、讲座与评论的入口。NBER 按工作论文首次发布年记录。[当前收录篇数、摘要覆盖与统计口径](https://healthecon.sencium.org/#about)随网站同步更新。
 
 ## 本地运行
 
