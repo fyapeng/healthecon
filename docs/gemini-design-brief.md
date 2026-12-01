@@ -2,7 +2,7 @@
 
 请作为中文知识产品的产品设计师和前端负责人，为面向公众的 **healthecon 健康经济学研究观察** 设计网站架构与响应式前端。你可以重新组织整个站点。当前页面是可运行的数据样例，布局、主视觉、导航名称和信息密度都由你重新判断。
 
-在线网站 https://fyapeng.com/healthecon/  
+在线网站 https://healthecon.fyapeng.com/\
 公开仓库 https://github.com/fyapeng/healthecon  
 数据接口说明见仓库中的 docs/reading-data.md。
 

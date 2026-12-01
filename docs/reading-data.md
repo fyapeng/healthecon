@@ -1,6 +1,6 @@
 # 前端读取数据
 
-在线页面和[关于页的当前篇数](https://fyapeng.com/healthecon/#about)读取同一套按月发布的数据。首页 HTML 中的 `healthecon-public-data` 指向该版公开数据的根目录。
+在线页面和[关于页的当前篇数](https://healthecon.fyapeng.com/#about)读取同一套按月发布的数据。首页 HTML 中的 `healthecon-public-data` 指向该版公开数据的根目录。
  
 - `archive-stats.json` 的 `summary.regular` 是五大刊卷期研究论文数，`summary.top5` 包含另外收录的提前在线论文和讲座、评论。各类篇数可从五大刊栏目分别点入清单。
 - `catalog/top5.json`、`catalog/nber.json` 和 `catalog/other.json` 合起来是健康研究目录。`catalog/all.json` 还包含用于检索、核对和统计分母的其他书目。全文处理任务数独立于健康目录收录数。
