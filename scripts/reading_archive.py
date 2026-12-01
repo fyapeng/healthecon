@@ -354,7 +354,7 @@ def build(args):
         if key not in papers:
             continue
         # Only public bibliographic fields; ratings, reading history and personal notes are outside this dataset.
-        url = "https://fyapeng.com/senlab/papers/" + w["id"] + "/"
+        url = "https://senlab.fyapeng.com/papers/" + w["id"] + "/"
         details[key]["senlab"] = url
         if w["abstract_kind"] == "original" and w["lang"] == "en":
             put(key, w.get("abstract"), "SenLab", url, "原文", 3)
