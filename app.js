@@ -262,6 +262,20 @@ function home(p) {
   const compare = p.get("nber") !== "off";
   const year = latestYear();
   return `${homeFeature()}
+    <section class="health30-feature" aria-label="长篇综述">
+      <a class="health30-cover" href="https://bing.sencium.org/article/2026-11-29-health-economics-thirty-years" target="_blank" rel="noreferrer noopener">
+        <img src="assets/research/health-30-cover.jpg" alt="如此健康三十年：健康经济学的发展" loading="lazy" />
+      </a>
+      <div class="health30-copy">
+        <p class="eyebrow">长篇综述 · 申椿</p>
+        <h2>如此健康三十年：健康经济学的发展</h2>
+        <p>以两版《健康经济学手册》与近十五年研究进展为主线，从 Arrow (1963) 与 Grossman 健康资本出发，梳理可信度革命、选择市场与市场设计，并结合中国医改与医疗 AI 讨论未来方向。</p>
+        <div class="actions">
+          <a class="btn" href="https://bing.sencium.org/article/2026-11-29-health-economics-thirty-years" target="_blank" rel="noreferrer noopener">阅读全文 ↗</a>
+          <span>2026 年 11 月</span>
+        </div>
+      </div>
+    </section>
     <section class="home-trend"><div><h2>健康研究占多少？</h2><p id="home-finding">${esc(homeFinding(venue, scope, compare))}</p><form class="controls compact" data-auto>${select("venue", "五大刊合计", jnames, venue)}<select name="basis" aria-label="趋势时间范围"><option value="toc">2010–2025 · 核对卷期</option><option value="issue" ${scope === "issue" ? "selected" : ""}>2003 年起 · 收录卷期</option></select><label><input type="checkbox" name="showNber" ${compare ? "checked" : ""}> 对照 NBER</label></form><small>更新至 ${esc(stats.cutoff)}</small></div><div id="home-figure">${homeSeries(venue, scope, compare)}</div></section>
     ${homeComposition()}
     <section class="shelf"><h2>${year} 年的研究</h2><p class="meta">截至 ${esc(stats.cutoff)}，本年累计</p><div class="editions">${[
